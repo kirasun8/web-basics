@@ -1,0 +1,13 @@
+{
+  "name": "@finbook/cli-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "@finbook/common": "workspace:*",
+    "@finbook/ledger": "workspace:*",
+    "@finbook/storage-memory": "workspace:*"
+  }
+}

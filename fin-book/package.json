@@ -1,0 +1,8 @@
+{
+  "name": "fin-book",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "pnpm --filter @finbook/cli-app start"
+  }
+}

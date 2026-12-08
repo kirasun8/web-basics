@@ -1,0 +1,36 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  apps/cli:
+    dependencies:
+      '@finbook/common':
+        specifier: workspace:*
+        version: link:../../packages/common
+      '@finbook/ledger':
+        specifier: workspace:*
+        version: link:../../packages/ledger
+      '@finbook/storage-memory':
+        specifier: workspace:*
+        version: link:../../packages/storage-memory
+
+  packages/common: {}
+
+  packages/ledger:
+    dependencies:
+      '@finbook/common':
+        specifier: workspace:*
+        version: link:../common
+      '@finbook/parser':
+        specifier: workspace:*
+        version: link:../parser
+
+  packages/parser: {}
+
+  packages/storage-memory: {}
